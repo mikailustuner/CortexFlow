@@ -1,0 +1,55 @@
+{
+  "name": "cortexflow",
+  "version": "2.0.0",
+  "description": "Revolutionary AI extension that tracks your cognitive load and adapts content in real-time. Experience intelligent web browsing that understands your mental state and optimizes information presentation for maximum comprehension and engagement.",
+  "type": "module",
+  "main": "dist/src/background.js",
+  "author": {
+    "name": "CORTEXFLOW Team",
+    "email": "contact@cortexflow.ai",
+    "url": "https://cortexflow.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "chrome-extension",
+    "ai",
+    "cognitive-load",
+    "content-adaptation",
+    "learning",
+    "productivity",
+    "intelligent-browsing",
+    "real-time-ai",
+    "mental-state-tracking"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cortexflow/cortexflow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cortexflow/cortexflow/issues"
+  },
+  "homepage": "https://cortexflow.ai",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "idb": "^7.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@types/chrome": "^0.0.251",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.8"
+  }
+}
